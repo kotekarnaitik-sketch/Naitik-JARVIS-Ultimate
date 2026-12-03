@@ -2,7 +2,7 @@
 package com.naitik.jarvis.ultimate
 
 import android.app.Activity
-import android.app.AlarmClock
+import android.provider.AlarmClock.
 import android.content.Intent
 import android.graphics.Color
 import android.graphics.Typeface
