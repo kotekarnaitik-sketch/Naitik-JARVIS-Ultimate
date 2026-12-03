@@ -9,11 +9,14 @@
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
+
+        <package android:name="com.dts.freefireth" />
+        <package android:name="com.dts.freefiremax" />
     </queries>
 
     <application
         android:allowBackup="true"
-        android:label="NAITIK JARVIS"
+        android:label="NAITIK JARVIS ULTIMATE"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:usesCleartextTraffic="false">
 
